@@ -1,0 +1,38 @@
+{
+    "resourceType": "Bundle",
+    "type": "collection",
+    "entry": [
+        {
+            "resource": {
+                "resourceType": "Patient",
+                "id": "1",
+                "name": [
+                    {
+                        "given": [
+                            "John"
+                        ],
+                        "family": "Doe"
+                    }
+                ],
+                "gender": "male",
+                "birthDate": "1980-01-01"
+            }
+        },
+        {
+            "resource": {
+                "resourceType": "Patient",
+                "id": "2",
+                "name": [
+                    {
+                        "given": [
+                            "Jane"
+                        ],
+                        "family": "Doe"
+                    }
+                ],
+                "gender": "female",
+                "birthDate": "1985-02-02"
+            }
+        }
+    ]
+}
